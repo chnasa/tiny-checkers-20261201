@@ -4,7 +4,7 @@
 
 English draughts (8x8, OpenSpiel dialect) in 4,096 bytes of Python 3.13,
 standard library only. Alpha-beta + iterative deepening to a fixed node
-budget (12,000 nodes/move, less late in a long trial), transposition
+budget (24,000 nodes/move, less late in a long trial), transposition
 table, killer + history move ordering, capture quiescence, material +
 piece-square evaluation. Deterministic: no clock, no unseeded randomness.
 
